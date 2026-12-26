@@ -1,0 +1,32 @@
+{
+  "paging": {
+    "page": 1,
+    "count": 1,
+    "maxPage": 1,
+    "itemsTotal": 1
+  },
+  "packages": [
+    {
+      "id": "space.nuvio.webos",
+      "title": "Nuvio TV",
+      "iconUri": "https://raw.githubusercontent.com/NuvioMedia/NuvioTVWebOS/main/icon.png",
+      "manifest": {
+        "id": "space.nuvio.webos",
+        "version": "1.8.2",
+        "type": "web",
+        "title": "Nuvio TV",
+        "appDescription": "Locally packaged LG webOS build for Nuvio TV.",
+        "iconUri": "https://raw.githubusercontent.com/NuvioMedia/NuvioTVWebOS/main/icon.png",
+        "sourceUrl": "https://github.com/NuvioMedia/NuvioWeb",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.8.2/NuvioTV-webOS-FullHD-1.8.2.ipk",
+        "ipkHash": {
+          "sha256": "60c32fbfe5248e4a0ea92946be3e90914d81724712d02d1e5b01647846074351"
+        },
+        "ipkSize": 18071342
+      },
+      "pool": "main",
+      "shortDescription": "Locally packaged LG webOS build for Nuvio TV."
+    }
+  ]
+}
